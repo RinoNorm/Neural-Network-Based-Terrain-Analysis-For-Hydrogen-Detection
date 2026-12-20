@@ -231,3 +231,7 @@ Nearby points may have almost identical soil and climate characteristics. In the
 For the next experiment, it would be useful to hold out an entire region before training, split images by acquisition area, and fit imputation parameters using only the training data. The current script imputes missing values separately for the training set and for the combined set of points that will later form the validation and test sets.
 
 Evaluating both models together will require georeferenced imagery. Predictions can be compared with geological maps and field gas measurements at the same locations.
+
+## CNN Dataset and Pretrained Model
+
+The CNN dataset and the pretrained model are available in the Releases section of this repository.
